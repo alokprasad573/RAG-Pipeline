@@ -1,2 +1,45 @@
-/.env/
-python.txt
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+.venv*
+
+# Environment variables
+.env
+.env.*
+.envrc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Database and vector store artifacts
+*.sqlite3
+*.db
+
+# Data and temporary files
+Data/
+*.log
+*.out
+*.cache
+*.pkl
+*.npz
+*.h5
+*.hdf5
+*.parquet
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
